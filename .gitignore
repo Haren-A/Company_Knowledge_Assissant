@@ -1,0 +1,15 @@
+.env
+__pycache__/
+.venv/
+node_modules/
+dist/
+graphify-out/
+backend/uploads/
+*.pyc
+*.log
+.pytest_cache/
+.vscode/
+.idea/
+.claude/
+.env.*
+!.env.example
